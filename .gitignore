@@ -1,0 +1,14 @@
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Build outputs
+**/target/
+**/dist/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
